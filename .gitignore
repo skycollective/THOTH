@@ -1,0 +1,14 @@
+# Environment files
+.env
+*.env
+.env.*
+
+# Secrets
+secrets.json
+credentials.json
+
+# Supabase CLI
+.supabase/
+
+# Node
+node_modules/
